@@ -1,0 +1,15 @@
+applicant_id,age,gender,income,employment_years,credit_score,loan_amount,loan_term_months,open_loans,region,purpose,default
+97701,45,M,40000,,553,756000,48,0,South,home,0
+97702,54,M,118300,11.1,570,803000,24,2,South,home,0
+97703,58,M,22000,8.9,669,660000,60,2,Central,medical,0
+97704,28,F,58500,0,779,751000,60,4,West,medical,0
+97705,37,F,,5.8,665,645000,24,2,Central,personal,0
+97706,64,F,120700,10.2,565,836000,12,1,East,personal,0
+97707,35,F,,4.2,788,168000,24,0,South,business,1
+97708,22,M,35400,2.5,830,659000,60,4,East,home,0
+97709,33,F,79500,5.3,848,270000,12,4,North,business,0
+97710,29,F,129600,5.0,589,86000,48,3,East,personal,0
+97711,23,M,44900,0,494,108000,24,3,Central,medical,0
+97712,53,M,122800,unknown,560,113000,48,0,East,home,0
+97713,38,F,-124900,5.3,655,265000,12,3,North,personal,0
+97714,57,M,115200,,660,86000,60,1,South,medical,0
